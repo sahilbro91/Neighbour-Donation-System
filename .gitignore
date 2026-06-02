@@ -1,0 +1,26 @@
+﻿# Local environment
+.env
+*.local
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# PHP dependencies/cache
+vendor/
+composer.lock
+
+# Node dependencies/cache, if frontend tooling is added later
+node_modules/
+dist/
+build/
+
+# Runtime uploads: keep demo images in repo, but ignore future user uploads if separated later
+assets/uploads/tmp/

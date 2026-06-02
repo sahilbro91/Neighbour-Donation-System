@@ -1,0 +1,107 @@
+.site-footer {
+    padding: 56px 0 28px;
+    background: #111b17;
+    color: #d8e5dd;
+    text-transform: capitalize;
+}
+
+.footer-container {
+    width: min(1220px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 0.7fr 0.7fr 0.8fr;
+    gap: 42px;
+    padding-bottom: 34px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.footer-brand img {
+    width: 220px;
+    padding: 12px 14px;
+    border-radius: 6px;
+    background: #ffffff;
+}
+
+.footer-brand p {
+    max-width: 430px;
+    margin: 20px 0 0;
+    color: #b8c6be;
+    font-size: 17px;
+    line-height: 1.65;
+}
+
+.footer-col h3 {
+    margin: 0 0 18px;
+    color: #ffffff;
+    font-size: 19px;
+}
+
+.footer-col a {
+    display: block;
+    margin-bottom: 12px;
+    color: #b8c6be;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.footer-col a:hover {
+    color: #ffffff;
+}
+
+.footer-bottom {
+    padding-top: 24px;
+    color: #9cab9f;
+    font-size: 15px;
+    text-align: center;
+}
+
+@media (max-width: 1050px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .footer-container {
+        width: min(100% - 28px, 1220px);
+    }
+}
+.footer-socials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 16px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 0;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 50%;
+    color: #d8e5dd;
+    background: rgba(255, 255, 255, 0.06);
+    transition: transform 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-2px);
+    border-color: rgba(255, 255, 255, 0.36);
+    background: rgba(7, 132, 69, 0.32);
+}
+
+.footer-socials svg {
+    width: 20px;
+    height: 20px;
+    stroke: currentColor;
+    stroke-width: 2;
+    fill: none;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
